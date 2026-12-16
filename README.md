@@ -1,4 +1,4 @@
-# VibeFinder 0.9.9 Beta
+# VibeFinder 0.10.0 Beta
 
 VibeFinder is a Windows audio workflow application for searching and previewing large sound libraries, processing sounds through a VST3 FX Rack, and transferring results to REAPER.
 
@@ -22,9 +22,19 @@ Visit the [VibeFinder Releases page](https://github.com/jeonhoon528/VibeFinder-R
 - Tags, folders, notes, settings, and saved layouts
 - VibeAnalyzer views for Windows audio output: Waveform, Oscilloscope, Spectrogram, Spectrum, Stereo, and Loudness
 
+## What's New in 0.10.0 Beta
+
+- Find more samples by manufacturer with restored SMED support and optional checks of bundled documents.
+- Search large libraries faster and transfer tags, favorites, shortcuts and color presets between computers.
+- Import selected files from VibeFinder directly into REAPER and choose a layout in REAPER’s own multi-file dialog.
+
+After updating, choose **Force Rescan** for existing libraries to refresh their metadata. For REAPER, close it, update the automatic connection in VibeFinder’s **Transfer Settings / Connection**, then restart REAPER. The connection update alone does not require a library rescan.
+
+[Download for Windows x64](https://github.com/jeonhoon528/VibeFinder-Releases/releases/download/v0.10.0/VibeFinder-0.10.0-Beta-User-Setup.exe) · [Full release notes — English / 한국어](RELEASE-NOTES-0.10.0.md)
+
 ## What's New in 0.9.9 Beta
 
-More complete metadata indexing, search filters with autocomplete, detachable sections, and sample columns that fit the panel. After updating, right-click each existing library and choose **Force Rescan** to refresh its metadata.
+More complete metadata indexing, search filters with autocomplete, detachable sections, and sample columns that fit the panel.
 
 [Full release notes — English / 한국어](RELEASE-NOTES-0.9.9.md)
 
@@ -51,7 +61,7 @@ More complete metadata indexing, search filters with autocomplete, detachable se
 
 ## Upgrading from 0.9.4 or earlier
 
-Install `VibeFinder-0.9.8-Beta-User-Setup.exe` once to receive the new updater. Future compatible releases can be installed from within VibeFinder. An older all-users installation is retained until removed separately.
+Install `VibeFinder-0.10.0-Beta-User-Setup.exe` once to receive the new updater. Future compatible releases can be installed from within VibeFinder. An older all-users installation is retained until removed separately.
 
 | Action | How to Use |
 | --- | --- |
@@ -75,7 +85,7 @@ Rescanning still checks the file list in the selected scope. Missing files are m
 
 ## Installation
 
-1. Download `VibeFinder-0.9.8-Beta-User-Setup.exe` from the [Releases page](https://github.com/jeonhoon528/VibeFinder-Releases/releases).
+1. Download `VibeFinder-0.10.0-Beta-User-Setup.exe` from the [Releases page](https://github.com/jeonhoon528/VibeFinder-Releases/releases).
 2. Run the installer and follow the installation instructions.
 3. Launch VibeFinder.
 
@@ -103,13 +113,13 @@ VibeAnalyzer visualizes Windows audio output using loopback capture. Audio route
 
 ## Download Integrity
 
-SHA-256 for `VibeFinder-0.9.8-Beta-User-Setup.exe`:
+SHA-256 for `VibeFinder-0.10.0-Beta-User-Setup.exe`:
 
 ```text
-7ce830c89e934b6adffcd04369c4f3dacee20b4d1c8b3259cf5b63f229577340
+00876c0ef370b9f09bd55e4f163332c9f8c77114c3bf777e93697c582f572e4c
 ```
 
-Checksums for the installer, PRISM add-on, and corresponding-source archives are available in `SHA256SUMS.txt` on the Releases page.
+Checksums for the installer, release notes and corresponding-source archives are available in `SHA256SUMS.txt` on the Releases page.
 
 ## License and Copyright
 
